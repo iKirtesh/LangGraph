@@ -1,0 +1,16 @@
+[project]
+name = "langgraph-agent"
+version = "0.1.0"
+description = "A premium LangGraph agent project with custom state, tools, memory, and rich console outputs, running Gemini LLM."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langgraph>=0.1.0",
+    "langchain-google-genai>=1.0.0",
+    "langchain-community>=0.1.0",
+    "python-dotenv>=1.0.1",
+    "rich>=13.7.0",
+]
+
+[tool.uv]
+package = false
